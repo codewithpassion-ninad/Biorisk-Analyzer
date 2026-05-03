@@ -1,0 +1,60 @@
+{
+  "nodes_created": 115,
+  "relationships_created": 4275,
+  "drugs": 15,
+  "proteins": 100,
+  "adverse_events": 6626,
+  "targets": 0,
+  "start_time": "2026-05-03T00:11:09.182990",
+  "end_time": "2026-05-03T00:13:16.699257",
+  "node_counts": [
+    {
+      "label": "AdverseEvent",
+      "count": 1343
+    },
+    {
+      "label": "Protein",
+      "count": 100
+    },
+    {
+      "label": "Drug",
+      "count": 15
+    },
+    {
+      "label": "Target",
+      "count": 4
+    }
+  ],
+  "relationship_counts": [
+    {
+      "type": "CAUSES",
+      "count": 2410
+    },
+    {
+      "type": "INTERACTS_WITH",
+      "count": 1
+    }
+  ],
+  "sample_drugs": [
+    {
+      "name": "Aspirin",
+      "cid": 2244
+    },
+    {
+      "name": "Acetaminophen",
+      "cid": 1983
+    },
+    {
+      "name": "Ibuprofen",
+      "cid": 3672
+    },
+    {
+      "name": "Warfarin",
+      "cid": 54678486
+    },
+    {
+      "name": "Metformin",
+      "cid": 4091
+    }
+  ]
+}

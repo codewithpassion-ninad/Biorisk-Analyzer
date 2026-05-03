@@ -1,0 +1,6 @@
+drug1_name,drug1_drugbank_id,drug2_name,drug2_drugbank_id,description,severity,mechanism
+Warfarin,DB00682,Aspirin,DB00945,The risk or severity of bleeding can be increased when Warfarin is combined with Aspirin.,Major,Pharmacodynamic synergism
+Metformin,DB00331,Contrast media,DB09348,Metformin may increase the risk of lactic acidosis when combined with iodinated contrast media.,Major,Pharmacokinetic interaction
+Simvastatin,DB00641,Clarithromycin,DB00872,Clarithromycin may increase serum concentrations of Simvastatin by inhibiting CYP3A4.,Major,CYP3A4 inhibition
+Lisinopril,DB00722,Potassium,DB00761,Concurrent use may result in hyperkalemia.,Moderate,Pharmacodynamic interaction
+Omeprazole,DB00338,Clopidogrel,DB00758,Omeprazole may decrease the antiplatelet effect of Clopidogrel by inhibiting CYP2C19.,Moderate,CYP2C19 inhibition

@@ -1,0 +1,8 @@
+{
+  "source": "DrugBankDataIngestion",
+  "ingestion_date": "2026-05-02T23:51:16.076168",
+  "records_collected": 5,
+  "source_details": "DrugBank Known Interactions (Sample)",
+  "note": "Full DrugBank access requires commercial license",
+  "output_file": "data\\raw\\drugbank\\drugbank_interactions_sample.csv"
+}

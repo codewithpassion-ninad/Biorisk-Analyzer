@@ -1,0 +1,7 @@
+{
+  "source": "ChEMBLDataIngestion",
+  "ingestion_date": "2026-05-02T23:48:27.131809",
+  "records_collected": 709,
+  "source_details": "ChEMBL Database - Drug Mechanisms",
+  "output_file": "data\\raw\\chembl\\chembl_activities.csv"
+}

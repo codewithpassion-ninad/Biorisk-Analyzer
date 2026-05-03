@@ -1,0 +1,7 @@
+{
+  "source": "UniProtDataIngestion",
+  "ingestion_date": "2026-05-02T23:51:16.086346",
+  "records_collected": 100,
+  "source_details": "UniProt Database - Drug Metabolizing Enzymes",
+  "output_file": "data\\raw\\uniprot\\uniprot_drug_enzymes.csv"
+}

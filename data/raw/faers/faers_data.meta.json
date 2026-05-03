@@ -1,0 +1,8 @@
+{
+  "source": "FDAFAERSDataIngestion",
+  "ingestion_date": "2026-05-02T23:49:25.854382",
+  "records_collected": 6626,
+  "source_details": "FDA FAERS Database",
+  "drugs_processed": 9,
+  "output_file": "data\\raw\\faers\\faers_adverse_events.csv"
+}

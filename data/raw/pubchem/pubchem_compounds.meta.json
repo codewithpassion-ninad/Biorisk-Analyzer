@@ -1,0 +1,8 @@
+{
+  "source": "PubChemDataIngestion",
+  "ingestion_date": "2026-05-02T23:47:49.023795",
+  "records_collected": 15,
+  "source_details": "PubChem Public Database",
+  "api_endpoint": "https://pubchem.ncbi.nlm.nih.gov/rest/pug",
+  "output_file": "data\\raw\\pubchem\\pubchem_compounds.csv"
+}

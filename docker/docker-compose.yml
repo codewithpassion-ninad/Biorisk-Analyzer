@@ -1,0 +1,154 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:14-alpine
+    container_name: biorisk-postgres
+    environment:
+      POSTGRES_DB: biorisk
+      POSTGRES_USER: biorisk_user
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ../database/migrations:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U biorisk_user -d biorisk"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - biorisk-network
+
+  # MongoDB
+  mongodb:
+    image: mongo:6
+    container_name: biorisk-mongodb
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:-password}
+      MONGO_INITDB_DATABASE: biorisk
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/test --quiet
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - biorisk-network
+
+  # Redis
+  redis:
+    image: redis:7-alpine
+    container_name: biorisk-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - biorisk-network
+
+  # ML Service (FastAPI)
+  ml-service:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.ml-service
+    container_name: biorisk-ml-service
+    environment:
+      DATABASE_URL: postgresql://biorisk_user:${DB_PASSWORD:-password}@postgres:5432/biorisk
+      MONGODB_URL: mongodb://admin:${MONGO_PASSWORD:-password}@mongodb:27017
+      REDIS_URL: redis://redis:6379
+      IBM_CLOUD_API_KEY: ${IBM_CLOUD_API_KEY}
+      IBM_WATSONX_PROJECT_ID: ${IBM_WATSONX_PROJECT_ID}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      DEBUG: ${DEBUG:-false}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../backend/ml-service:/app
+      - ../models:/app/models
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - biorisk-network
+    restart: unless-stopped
+
+  # Auth Service (Node.js/Express)
+  auth-service:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.auth-service
+    container_name: biorisk-auth-service
+    environment:
+      DATABASE_URL: postgresql://biorisk_user:${DB_PASSWORD:-password}@postgres:5432/biorisk
+      JWT_SECRET: ${JWT_SECRET}
+      JWT_EXPIRATION: ${JWT_EXPIRATION:-24h}
+      PORT: 3000
+      NODE_ENV: production
+    ports:
+      - "3001:3000"
+    volumes:
+      - ../backend/auth-service:/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - biorisk-network
+    restart: unless-stopped
+
+  # Frontend (React)
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    container_name: biorisk-frontend
+    environment:
+      REACT_APP_ML_SERVICE_URL: http://localhost:8000
+      REACT_APP_AUTH_SERVICE_URL: http://localhost:3001
+    ports:
+      - "80:80"
+    depends_on:
+      - ml-service
+      - auth-service
+    networks:
+      - biorisk-network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    driver: local
+  mongodb_data:
+    driver: local
+  redis_data:
+    driver: local
+
+networks:
+  biorisk-network:
+    driver: bridge
+
+# Made with Bob

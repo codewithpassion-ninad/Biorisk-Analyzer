@@ -1,0 +1,101 @@
+uniprot_id,gene_name,protein_name,organism,reviewed
+O75897,SULT1C4,Sulfotransferase 1C4,Homo sapiens,True
+P05177,CYP1A2,Cytochrome P450 1A2,Homo sapiens,True
+P0DTE4,UGT2A1,UDP-glucuronosyltransferase 2A1,Homo sapiens,True
+P10632,CYP2C8,Cytochrome P450 2C8,Homo sapiens,True
+P10635,CYP2D6,Cytochrome P450 2D6,Homo sapiens,True
+P19099,CYP11B2,"Cytochrome P450 11B2, mitochondrial",Homo sapiens,True
+P19224,UGT1A6,UDP-glucuronosyltransferase 1A6,Homo sapiens,True
+P20815,CYP3A5,Cytochrome P450 3A5,Homo sapiens,True
+P50226,SULT1A2,Sulfotransferase 1A2,Homo sapiens,True
+P54855,UGT2B15,UDP-glucuronosyltransferase 2B15,Homo sapiens,True
+P78383,SLC35B1,Solute carrier family 35 member B1,Homo sapiens,True
+Q02928,CYP4A11,Cytochrome P450 4A11,Homo sapiens,True
+Q16696,CYP2A13,Cytochrome P450 2A13,Homo sapiens,True
+Q6V0L0,CYP26C1,Cytochrome P450 26C1,Homo sapiens,True
+Q76EJ3,SLC35D2,Nucleotide sugar transporter SLC35D2,Homo sapiens,True
+Q96SQ9,CYP2S1,Cytochrome P450 2S1,Homo sapiens,True
+Q9HAW9,UGT1A8,UDP-glucuronosyltransferase 1A8,Homo sapiens,True
+Q9HB55,CYP3A43,Cytochrome P450 3A43,Homo sapiens,True
+Q9HBI6,CYP4F11,Cytochrome P450 4F11,Homo sapiens,True
+A0A087X1C5,CYP2D7,Cytochrome P450 2D7,Homo sapiens,True
+O43174,CYP26A1,Cytochrome P450 26A1,Homo sapiens,True
+O43447,PPIH,Peptidyl-prolyl cis-trans isomerase H,Homo sapiens,True
+P05093,CYP17A1,"Steroid 17-alpha-hydroxylase/17,20 lyase",Homo sapiens,True
+P0DMN0,SULT1A4,Sulfotransferase 1A4,Homo sapiens,True
+P33260,CYP2C18,Cytochrome P450 2C18,Homo sapiens,True
+P35503,UGT1A3,UDP-glucuronosyltransferase 1A3,Homo sapiens,True
+P45877,PPIC,Peptidyl-prolyl cis-trans isomerase C,Homo sapiens,True
+P49888,SULT1E1,Sulfotransferase 1E1,Homo sapiens,True
+P51589,CYP2J2,Cytochrome P450 2J2,Homo sapiens,True
+P98187,CYP4F8,Cytochrome P450 4F8,Homo sapiens,True
+Q16850,CYP51A1,Lanosterol 14-alpha demethylase,Homo sapiens,True
+Q16880,UGT8,2-hydroxyacylsphingosine 1-beta-galactosyltransferase,Homo sapiens,True
+Q6NT55,CYP4F22,Ultra-long-chain fatty acid omega-hydroxylase,Homo sapiens,True
+Q6ZWL3,CYP4V2,Cytochrome P450 4V2,Homo sapiens,True
+Q9BR01,SULT4A1,Sulfotransferase 4A1,Homo sapiens,True
+Q9NR63,CYP26B1,Cytochrome P450 26B1,Homo sapiens,True
+Q9UNP9,PPIE,Peptidyl-prolyl cis-trans isomerase E,Homo sapiens,True
+Q9Y3C6,PPIL1,Peptidyl-prolyl cis-trans isomerase-like 1,Homo sapiens,True
+O00204,SULT2B1,Sulfotransferase 2B1,Homo sapiens,True
+O15528,CYP27B1,"25-hydroxyvitamin D-1 alpha hydroxylase, mitochondrial",Homo sapiens,True
+O43704,SULT1B1,Sulfotransferase 1B1,Homo sapiens,True
+O60656,UGT1A9,UDP-glucuronosyltransferase 1A9,Homo sapiens,True
+P05108,CYP11A1,"Cholesterol side-chain cleavage enzyme, mitochondrial",Homo sapiens,True
+P08684,CYP3A4,Cytochrome P450 3A4,Homo sapiens,True
+P11511,CYP19A1,Aromatase,Homo sapiens,True
+P15538,CYP11B1,"Cytochrome P450 11B1, mitochondrial",Homo sapiens,True
+P16662,UGT2B7,UDP-glucuronosyltransferase 2B7,Homo sapiens,True
+P22310,UGT1A4,UDP-glucuronosyltransferase 1A4,Homo sapiens,True
+P22680,CYP7A1,Cytochrome P450 7A1,Homo sapiens,True
+P23284,PPIB,Peptidyl-prolyl cis-trans isomerase B,Homo sapiens,True
+P24462,CYP3A7,Cytochrome P450 3A7,Homo sapiens,True
+P24903,CYP2F1,Cytochrome P450 2F1,Homo sapiens,True
+P33261,CYP2C19,Cytochrome P450 2C19,Homo sapiens,True
+P50225,SULT1A1,Sulfotransferase 1A1,Homo sapiens,True
+P78329,CYP4F2,Cytochrome P450 4F2,Homo sapiens,True
+P78381,SLC35A2,UDP-galactose translocator,Homo sapiens,True
+Q06520,SULT2A1,Sulfotransferase 2A1,Homo sapiens,True
+Q07973,CYP24A1,"1,25-dihydroxyvitamin D(3) 24-hydroxylase, mitochondrial",Homo sapiens,True
+Q08477,CYP4F3,Cytochrome P450 4F3,Homo sapiens,True
+Q08752,PPID,Peptidyl-prolyl cis-trans isomerase D,Homo sapiens,True
+Q16647,PTGIS,Prostacyclin synthase,Homo sapiens,True
+Q16678,CYP1B1,Cytochrome P450 1B1,Homo sapiens,True
+Q6IMI6,SULT1C3,Sulfotransferase 1C3,Homo sapiens,True
+Q6VVX0,CYP2R1,Vitamin D 25-hydroxylase,Homo sapiens,True
+Q7Z449,CYP2U1,Cytochrome P450 2U1,Homo sapiens,True
+Q8TAV3,CYP2W1,Cytochrome P450 2W1,Homo sapiens,True
+Q9HAW7,UGT1A7,UDP-glucuronosyltransferase 1A7,Homo sapiens,True
+Q9HCS2,CYP4F12,Cytochrome P450 4F12,Homo sapiens,True
+Q9UNU6,CYP8B1,7-alpha-hydroxycholest-4-en-3-one 12-alpha-hydroxylase,Homo sapiens,True
+Q9Y6A2,CYP46A1,Cholesterol 24-hydroxylase,Homo sapiens,True
+O00338,SULT1C2,Sulfotransferase 1C2,Homo sapiens,True
+O75795,UGT2B17,UDP-glucuronosyltransferase 2B17,Homo sapiens,True
+O75881,CYP7B1,Cytochrome P450 7B1,Homo sapiens,True
+P04798,CYP1A1,Cytochrome P450 1A1,Homo sapiens,True
+P0DMM9,SULT1A3,Sulfotransferase 1A3,Homo sapiens,True
+P11509,CYP2A6,Cytochrome P450 2A6,Homo sapiens,True
+P16435,POR,NADPH--cytochrome P450 reductase,Homo sapiens,True
+P20853,CYP2A7,Cytochrome P450 2A7,Homo sapiens,True
+P35504,UGT1A5,UDP-glucuronosyltransferase 1A5,Homo sapiens,True
+P62937,PPIA,Peptidyl-prolyl cis-trans isomerase A,Homo sapiens,True
+Q4G0S4,CYP27C1,Cytochrome P450 27C1,Homo sapiens,True
+Q9BY64,UGT2B28,UDP-glucuronosyltransferase 2B28,Homo sapiens,True
+Q9NTN3,SLC35D1,Nucleotide sugar transporter SLC35D1,Homo sapiens,True
+Q9NYL5,CYP39A1,24-hydroxycholesterol 7-alpha-hydroxylase,Homo sapiens,True
+Q9NYU2,UGGT1,UDP-glucose:glycoprotein glucosyltransferase 1,Homo sapiens,True
+P05181,CYP2E1,Cytochrome P450 2E1,Homo sapiens,True
+P06133,UGT2B4,UDP-glucuronosyltransferase 2B4,Homo sapiens,True
+P08686,CYP21A2,Steroid 21-hydroxylase,Homo sapiens,True
+P0DTE5,UGT2A2,UDP-glucuronosyltransferase 2A2,Homo sapiens,True
+P11712,CYP2C9,Cytochrome P450 2C9,Homo sapiens,True
+P13584,CYP4B1,Cytochrome P450 4B1,Homo sapiens,True
+P20813,CYP2B6,Cytochrome P450 2B6,Homo sapiens,True
+P22309,UGT1A1,UDP-glucuronosyltransferase 1A1,Homo sapiens,True
+P24557,TBXAS1,Thromboxane-A synthase,Homo sapiens,True
+P30405,PPIF,"Peptidyl-prolyl cis-trans isomerase F, mitochondrial",Homo sapiens,True
+Q02318,CYP27A1,"Sterol 26-hydroxylase, mitochondrial",Homo sapiens,True
+Q5TCH4,CYP4A22,Cytochrome P450 4A22,Homo sapiens,True
+Q86W10,CYP4Z1,Cytochrome P450 4Z1,Homo sapiens,True
+Q9HAW8,UGT1A10,UDP-glucuronosyltransferase 1A10,Homo sapiens,True
+Q9NYU1,UGGT2,UDP-glucose:glycoprotein glucosyltransferase 2,Homo sapiens,True
